@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>A ligar ao socials-gen…</title>
+</head>
+<body style="font-family: system-ui, sans-serif; margin: 3rem">
+<p>A concluir a ligação ao TikTok no socials-gen deste computador…</p>
+<script>
+  // TikTok only accepts HTTPS redirect URIs for web apps. Publish this page at the HTTPS address registered in the
+  // TikTok app (and in TikTok:RedirectUri), e.g. https://<site>.netlify.app/oauth/tiktok/ . It forwards only the
+  // OAuth result parameters to the local API on the same PC; nothing is stored or sent anywhere else.
+  (function () {
+    var src = new URLSearchParams(window.location.search), out = new URLSearchParams();
+    ["code", "state", "error", "error_description", "scopes"].forEach(function (k) { if (src.has(k)) out.set(k, src.get(k)); });
+    window.location.replace("http://localhost:5080/api/oauth/tiktok/callback?" + out.toString());
+  })();
+</script>
+<noscript>Ative o JavaScript para concluir a ligação.</noscript>
+</body>
+</html>
