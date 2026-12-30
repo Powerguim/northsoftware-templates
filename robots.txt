@@ -1,2 +1,11 @@
+User-agent: facebookexternalhit
+User-agent: meta-externalagent
+User-agent: Facebot
+Allow: /socialgen/
+Allow: /worldanswered/
+Disallow: /
+
 User-agent: *
+Allow: /socialgen/
+Allow: /worldanswered/
 Disallow: /
